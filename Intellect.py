@@ -1,1 +1,1 @@
-Initialize New Methods
+Initialize New Methods for accommplish our task very rapidly
